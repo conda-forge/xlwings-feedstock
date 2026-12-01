@@ -1,6 +1,6 @@
 {% set name = "xlwings" %}
-{% set version = "0.37.12" %}
-{% set sha256 = "541d9e6c70867d11673b1ebaa544060a98e9a1fff3ed91c908830827fdf78d2e" %}
+{% set version = "0.37.14" %}
+{% set sha256 = "83e573c3d753899faa3da17bd8a54f0466768a907d67da8e0847f2bf7528303a" %}
 
 package:
   name: {{ name|lower }}
